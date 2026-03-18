@@ -1,0 +1,20 @@
+[project]
+name = "iaver"
+version = "0.1.0"
+description = "Multi-language AI code detector for evaluating student submissions"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.0.0",
+    "colorama>=0.4.0",
+    "rich>=13.0.0",
+    "charset-normalizer>=3.0.0",
+    "pygments>=2.15.0"
+]
+
+[project.scripts]
+iaver = "iaver.main:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
